@@ -52,10 +52,11 @@ Page.html
 <div class="text-wrapper" >LOGIN</div></div>
 </body>
 </html>
+```
 
 
 global.css
-
+```
 @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
 * {
   -webkit-font-smoothing: antialiased;
@@ -80,9 +81,11 @@ a {
   font-family: "Inter-Regular";
   src: local("Inter-Regular");
 }
+```
+
 
 style.css
-
+```
 .android-medium {
   background-color: #ffffff;
   width: 100%;
