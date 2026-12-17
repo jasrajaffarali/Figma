@@ -35,7 +35,7 @@ Select the specific frame while generating code using Anima plugin.
 
 ## CODE:
 
-Page1.html
+Page.html
 ```
     <!DOCTYPE html>
 <html>
@@ -54,7 +54,7 @@ Page1.html
 </html>
 
 
-global1.css
+global.css
 
 @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
 * {
@@ -81,7 +81,7 @@ a {
   src: local("Inter-Regular");
 }
 
-style1.css
+style.css
 
 .android-medium {
   background-color: #ffffff;
@@ -131,105 +131,7 @@ style1.css
   white-space: nowrap;
 }
 ```
-Page2
-```
-page2.html
 
-    <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="android-medium" ><img class="drestein" src="img/drestein-1.png" /></div>
-</body>
-</html>
-
-global2.css
-
-
-    <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="android-medium" ><img class="drestein" src="img/drestein-1.png" /></div>
-</body>
-</html>
-
-style2.css
-
-
-    <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="android-medium" ><img class="drestein" src="img/drestein-1.png" /></div>
-</body>
-</html>
-```
-
-Page3
-```
-page3.html
-
-    <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="android-medium" ><img class="drestein" src="img/drestein-1.png" /></div>
-</body>
-</html>
-
-global3.css
-
-
-    <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="android-medium" ><img class="drestein" src="img/drestein-1.png" /></div>
-</body>
-</html>
-
-style3.css
-
-
-    <!DOCTYPE html>
-<html>
-<head>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<meta charset="utf-8" />
-<link rel="stylesheet" href="globals.css">
-<link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div class="android-medium" ><img class="drestein" src="img/drestein-1.png" /></div>
-</body>
-</html>
-```
 
 ## OUTPUT:
 ![alt text](<Screenshot (59).png>)
